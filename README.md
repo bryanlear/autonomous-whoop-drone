@@ -4,7 +4,7 @@
 
 * **Radio**: TX16S (Mac → USB → Raspberry Pi Pico → TX16S trainer port → ELRS → Air75) 
 
-* **Analog signal**: TP-link AC1300 + [Kepyur](https://github.com/gilankpam/kepyur) (FPV frames for gate detector: Air75's analog camera → TP-Link + Kepyur → Mac)
+* **Analog signal**: TP-link AC1300 using a [MacOS-patched version](https://github.com/juliensnz/goggles3-analog) of [Kepyur](https://github.com/gilankpam/kepyur)  (FPV frames for gate detector: Air75's analog camera → TP-Link + Kepyur → Mac → Gate Detector)
 
 * **IMU data**: Air75 II → ExpressLRS → TX16S → USB → Mac → Estimator
 
