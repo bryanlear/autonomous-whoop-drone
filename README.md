@@ -6,7 +6,7 @@
 
 * **Analog signal**: TP-link AC1300 + [Kepyur](https://github.com/gilankpam/kepyur) (FPV frames for gate detector: Air75's analog camera → TP-Link + Kepyur → Mac)
 
-* **IMU data**: IMU → Betaflight → ELRS receiver → TX16S → Mac → estimator
+* **IMU data**: Air75 II → ExpressLRS → TX16S → USB → Mac → Estimator
 
 ### Steps:
 
